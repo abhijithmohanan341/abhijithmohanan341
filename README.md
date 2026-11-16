@@ -16,9 +16,10 @@
 
 - 🎓 BCA Graduate from **Nirmala College, Muvattupuzha** (2026)
 - 💻 Passionate about building scalable, secure, and user-friendly web applications
-- 🌱 Currently sharpening my skills in **Python, Django, PHP, HTML, CSS ,JavaScript and  Database Management**
+- 🌱 Currently sharpening my skills in **Python, Django, PHP, HTML, CSS, JavaScript, Machine Learning and Database Management**
 - 🛠️ Experienced in designing relational databases and role-based workflow systems
 - 📊 Skilled in data visualization using **Power BI**
+- 👨‍🏫 Working as a **Junior Software Developer & Project Faculty**
 - 🤝 Strong believer in clean code, teamwork, and continuous learning
 
 ---
@@ -36,6 +37,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 **Databases & Tools**
 
@@ -50,30 +52,32 @@
 ### 🔥 Featured Projects
 
 #### 🛠️ [Serviquo – Home & Appliances Service Request Platform](#)
+
 **Tools:** Python, Django, HTML, CSS, JavaScript, SQLite
 
 A centralized, secure web platform that digitizes how users request home and appliance services — replacing unorganized, phone-based booking with a structured, privacy-first workflow.
 
-- Architected a **6-role system** (Admin, User, Service Provider, Company, Technician, Shop) with role-based access control, so each stakeholder gets a purpose-built dashboard
-- Designed a **relational database with 20+ interlinked tables** in SQLite to manage users, service requests, technician assignments, leave requests, and shop inventory
-- Built end-to-end **service request workflows**: users submit requests and track real-time status, while technicians/companies receive, update, and close them — all without exposing either party's phone number
-- Implemented a **Shop module** for browsing and purchasing service-related tools, spare parts, and equipment tied to active service requests
-- Enabled **technician leave management** and workload tracking for companies to coordinate assignments efficiently
-- Applied **Django's built-in security features** alongside custom validation to protect user data and prevent unauthorized cross-role access
-- Conducted **unit, integration, and user acceptance testing** to validate request routing, status updates, and role permissions before deployment
+- Architected a **6-role system** (Admin, User, Service Provider, Company, Technician, Shop) with role-based access control, so each stakeholder gets a purpose-built dashboard.
+- Designed a **relational database with 20+ interlinked tables** in SQLite to manage users, service requests, technician assignments, leave requests, and shop inventory.
+- Built end-to-end **service request workflows**: users submit requests and track real-time status, while technicians/companies receive, update, and close them — all without exposing either party's phone number.
+- Implemented a **Shop module** for browsing and purchasing service-related tools, spare parts, and equipment tied to active service requests.
+- Enabled **technician leave management** and workload tracking for companies to coordinate assignments efficiently.
+- Applied **Django's built-in security features** alongside custom validation to protect user data and prevent unauthorized cross-role access.
+- Conducted **unit, integration, and user acceptance testing** to validate request routing, status updates, and role permissions before deployment.
 
 #### 🅿️ [EasyPark – Online Parking Slot Booking System](#)
+
 **Tools:** PHP, HTML, CSS, JavaScript, MySQL
 
 A real-time, web-based parking slot booking system that replaces manual, first-come-first-serve parking management with a transparent, automated digital platform.
 
-- Designed a **normalized MySQL schema** (8 core tables — users, admins, parking plots, slots, bookings, vehicle types, complaints, feedback) with proper primary/foreign key relationships
-- Built a **live slot availability system** with visual, color-coded slot selection (booked vs. available) to prevent double-booking in real time
-- Developed dual interfaces: a **user portal** for registration, slot browsing, booking, cancellation, and feedback, and an **admin dashboard** with analytics on total users, plots, available slots, and booking trends
-- Implemented **booking and revenue reporting** with date-range filters and per-slot pricing, giving admins visibility into utilization and earnings
-- Added a **complaints and feedback loop** allowing users to raise issues and admins to respond directly within the platform
-- Applied **input validation and session-based authentication** to guard against SQL injection, XSS, and unauthorized access
-- Followed the full **SDLC**: requirements specification, DFD-based system design, unit/integration/system/UAT testing, and a phased rollout (pilot run → full deployment)
+- Designed a **normalized MySQL schema** (8 core tables — users, admins, parking plots, slots, bookings, vehicle types, complaints, feedback) with proper primary/foreign key relationships.
+- Built a **live slot availability system** with visual, color-coded slot selection (booked vs. available) to prevent double-booking in real time.
+- Developed dual interfaces: a **user portal** for registration, slot browsing, booking, cancellation, and feedback, and an **admin dashboard** with analytics on total users, plots, available slots, and booking trends.
+- Implemented **booking and revenue reporting** with date-range filters and per-slot pricing, giving admins visibility into utilization and earnings.
+- Added a **complaints and feedback loop** allowing users to raise issues and admins to respond directly within the platform.
+- Applied **input validation and session-based authentication** to guard against SQL injection, XSS, and unauthorized access.
+- Followed the full **SDLC**: requirements specification, DFD-based system design, unit/integration/system/UAT testing, and a phased rollout (pilot run → full deployment).
 
 > 💡 Replace the `#` links above with your actual repository URLs.
 
@@ -81,10 +85,23 @@ A real-time, web-based parking slot booking system that replaces manual, first-c
 
 ### 💼 Experience
 
-**Python & Django Intern** — Progressive Software Solutions and Training *(Oct 2025 – Mar 2026)*
-- Developed a Django-based web application with dynamic data handling and backend logic for real-time operations
-- Designed and managed a relational database (SQLite) for efficient data storage and retrieval
-- Performed debugging, testing, and workflow improvements
+**Junior Software Developer & Project Faculty**  
+**Progressive Software Solutions and Training, Muvattupuzha**  
+*July 2026 – Present*
+
+- Developing web applications using modern programming technologies and frameworks.
+- Working on frontend and backend development, database management, and application workflows.
+- Guiding students through programming concepts, practical coding exercises, and project development.
+- Assisting students in designing, developing, debugging, and implementing software projects.
+- Supporting technical training sessions and helping students strengthen their practical programming skills.
+
+**Python & Django Intern**  
+**Progressive Software Solutions and Training**  
+*October 2025 – March 2026*
+
+- Developed a Django-based web application with dynamic data handling and backend logic for real-time operations.
+- Designed and managed a relational database (SQLite) for efficient data storage and retrieval.
+- Performed debugging, testing, and workflow improvements.
 
 ---
 
@@ -120,4 +137,6 @@ A real-time, web-based parking slot booking system that replaces manual, first-c
   <a href="https://github.com/abhijithmohanan341" target="_blank">GitHub</a>
 </p>
 
-<p align="center"><i>Open to opportunities in software development, especially Python/Django roles.</i></p>
+<p align="center">
+  <i>Open to opportunities in software development, especially Python/Django roles.</i>
+</p>
