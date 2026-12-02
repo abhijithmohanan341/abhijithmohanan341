@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Abhijith Mohanan 👋</h1>
-<h3 align="center">Software Developer | Python & Django Enthusiast | BCA Graduate</h3>
+<h3 align="center">Junior Software Developer | Python & Django Enthusiast | BCA Graduate</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abhijithmohanan341" target="_blank">
