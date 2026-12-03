@@ -1,169 +1,142 @@
-<!-- ===================== HEADER ===================== -->
-<div align="center">
+<h1 align="center">Hi there, I'm Abhijith Mohanan 👋</h1>
+<h3 align="center">Junior Software Developer | Python & Django Enthusiast | BCA Graduate</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abhijith%20Mohanan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Junior%20Software%20Developer%20%7C%20Python%20%26%20Django&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="header" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/abhijithmohanan341" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:abhijithmohanan341@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Building+scalable+%26+secure+web+apps;Python+%7C+Django+%7C+PHP+%7C+MySQL;Role-based+systems+%26+clean+architecture;Open+to+Python%2FDjango+opportunities+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+---
 
-<br/><br/>
+### 🚀 About Me
 
-<a href="https://www.linkedin.com/in/abhijithmohanan341"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:abhijithmohanan341@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/abhijithmohanan341"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<img src="https://komarev.com/ghpvc/?username=abhijithmohanan341&label=Profile%20Views&color=2c5364&style=for-the-badge" alt="views"/>
+- 🎓 BCA Graduate from **Nirmala College, Muvattupuzha** (2026)
+- 💻 Passionate about building scalable, secure, and user-friendly web applications
+- 🌱 Currently sharpening my skills in **Python, Django, PHP, HTML, CSS, JavaScript, Machine Learning and Database Management**
+- 🛠️ Experienced in designing relational databases and role-based workflow systems
+- 📊 Skilled in data visualization using **Power BI**
+- 👨‍🏫 Working as a **Junior Software Developer & Project Faculty**
+- 🤝 Strong believer in clean code, teamwork, and continuous learning
 
-</div>
+---
 
-<br/>
-
-<!-- ===================== ABOUT ===================== -->
-## 👨‍💻 About Me
-
-```python
-class AbhijithMohanan:
-    role      = "Junior Software Developer & Project Faculty"
-    education = "BCA, Nirmala College, Muvattupuzha (2026)"
-    location  = "Kerala, India 🇮🇳"
-    focus     = ["Python", "Django", "PHP", "Machine Learning", "Database Design"]
-    superpower = "Turning messy real-world workflows into clean, secure web apps"
-    motto     = "Clean code. Strong teamwork. Continuous learning."
-
-    def open_to(self):
-        return "Software Development roles — especially Python / Django"
-```
-
-- 🛠️ Experienced in designing **relational databases** and **role-based workflow systems**
-- 📊 Skilled in **data visualization** using Power BI
-- 👨‍🏫 Mentoring students through projects, debugging and practical coding
-
-<br/>
-
-<!-- ===================== TECH STACK ===================== -->
-## 🧰 Tech Stack
+### 🧰 Tech Stack
 
 **Languages & Frameworks**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,django,php,java,cpp,c,js,html,css,sklearn&theme=dark" alt="languages" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 **Databases & Tools**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,powerbi,git,github,vscode&theme=dark" alt="tools" />
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 🔥 Featured Projects
+
+#### 🛠️ [Serviquo – Home & Appliances Service Request Platform](#)
+
+**Tools:** Python, Django, HTML, CSS, JavaScript, SQLite
+
+A centralized, secure web platform that digitizes how users request home and appliance services — replacing unorganized, phone-based booking with a structured, privacy-first workflow.
+
+- Architected a **6-role system** (Admin, User, Service Provider, Company, Technician, Shop) with role-based access control, so each stakeholder gets a purpose-built dashboard.
+- Designed a **relational database with 20+ interlinked tables** in SQLite to manage users, service requests, technician assignments, leave requests, and shop inventory.
+- Built end-to-end **service request workflows**: users submit requests and track real-time status, while technicians/companies receive, update, and close them — all without exposing either party's phone number.
+- Implemented a **Shop module** for browsing and purchasing service-related tools, spare parts, and equipment tied to active service requests.
+- Enabled **technician leave management** and workload tracking for companies to coordinate assignments efficiently.
+- Applied **Django's built-in security features** alongside custom validation to protect user data and prevent unauthorized cross-role access.
+- Conducted **unit, integration, and user acceptance testing** to validate request routing, status updates, and role permissions before deployment.
+
+#### 🅿️ [EasyPark – Online Parking Slot Booking System](#)
+
+**Tools:** PHP, HTML, CSS, JavaScript, MySQL
+
+A real-time, web-based parking slot booking system that replaces manual, first-come-first-serve parking management with a transparent, automated digital platform.
+
+- Designed a **normalized MySQL schema** (8 core tables — users, admins, parking plots, slots, bookings, vehicle types, complaints, feedback) with proper primary/foreign key relationships.
+- Built a **live slot availability system** with visual, color-coded slot selection (booked vs. available) to prevent double-booking in real time.
+- Developed dual interfaces: a **user portal** for registration, slot browsing, booking, cancellation, and feedback, and an **admin dashboard** with analytics on total users, plots, available slots, and booking trends.
+- Implemented **booking and revenue reporting** with date-range filters and per-slot pricing, giving admins visibility into utilization and earnings.
+- Added a **complaints and feedback loop** allowing users to raise issues and admins to respond directly within the platform.
+- Applied **input validation and session-based authentication** to guard against SQL injection, XSS, and unauthorized access.
+- Followed the full **SDLC**: requirements specification, DFD-based system design, unit/integration/system/UAT testing, and a phased rollout (pilot run → full deployment).
+
+> 💡 Replace the `#` links above with your actual repository URLs.
+
+---
+
+### 💼 Experience
+
+**Junior Software Developer & Project Faculty**  
+**Progressive Software Solutions and Training, Muvattupuzha**  
+*July 2026 – Present*
+
+- Developing web applications using modern programming technologies and frameworks.
+- Working on frontend and backend development, database management, and application workflows.
+- Guiding students through programming concepts, practical coding exercises, and project development.
+- Assisting students in designing, developing, debugging, and implementing software projects.
+- Supporting technical training sessions and helping students strengthen their practical programming skills.
+
+**Python & Django Intern**  
+**Progressive Software Solutions and Training**  
+*October 2025 – March 2026*
+
+- Developed a Django-based web application with dynamic data handling and backend logic for real-time operations.
+- Designed and managed a relational database (SQLite) for efficient data storage and retrieval.
+- Performed debugging, testing, and workflow improvements.
+
+---
+
+### 📜 Certifications
+
+- 🏅 Advanced AI Program (5-Day Workshop) — TechySpot LLP *(Feb 2026)*
+- 🐍 Python Programming — ICT Academy of Kerala *(Sep 2025)*
+- 📊 Data Visualization using Power BI — KGISL MicroCollege *(Jan 2025)*
+- 🤖 Python Basics for Data Science — IBM *(Aug 2023)*
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=abhijithmohanan341&show_icons=true&theme=radical" alt="GitHub Stats" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=abhijithmohanan341&theme=radical" alt="GitHub Streak" height="165"/>
 </p>
 
-<sub>Icons by <a href="https://skillicons.dev">skillicons.dev</a> — one reliable source, so every logo renders.</sub>
+<p align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abhijithmohanan341&layout=compact&theme=radical" alt="Top Languages" />
+</p>
 
-<br/>
+> 💡 These cards are generated by free third-party services (not run by GitHub) and can occasionally go down or get paused. If a card shows broken, refresh after a few minutes — the underlying data (your commits, languages, streak) is never lost, only the live image fetch.
 
-<!-- ===================== PROJECTS ===================== -->
-## 🔥 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛠️ Serviquo
-**Home & Appliance Service Request Platform**
-
-`Python` `Django` `HTML` `CSS` `JavaScript` `SQLite`
-
-A secure, privacy-first platform replacing phone-based service booking with a structured digital workflow.
-
-- 🔐 **6-role system** (Admin, User, Provider, Company, Technician, Shop) with role-based access control
-- 🗄️ **20+ interlinked tables** for requests, assignments, leave & inventory
-- 📡 Real-time request tracking — **without exposing phone numbers**
-- 🛒 Shop module for tools, spare parts & equipment
-- 📅 Technician leave & workload management
-- ✅ Unit, integration & UAT testing
-
-<a href="#"><img src="https://img.shields.io/badge/View_Project-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="Serviquo"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🅿️ EasyPark
-**Online Parking Slot Booking System**
-
-`PHP` `HTML` `CSS` `JavaScript` `MySQL`
-
-A real-time booking system that replaces manual, first-come-first-serve parking with an automated platform.
-
-- 🧱 **Normalized MySQL schema** — 8 core tables with PK/FK relations
-- 🟢🔴 Live, color-coded slot availability — **no double-booking**
-- 👤 User portal + 📊 Admin analytics dashboard
-- 💰 Booking & revenue reports with date filters
-- 💬 Complaints & feedback loop
-- 🛡️ Session auth + validation against SQLi & XSS
-
-<a href="#"><img src="https://img.shields.io/badge/View_Project-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="EasyPark"/></a>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ===================== EXPERIENCE ===================== -->
-## 💼 Experience
-
-**🔹 Junior Software Developer & Project Faculty** — *Progressive Software Solutions and Training, Muvattupuzha*
-`July 2026 – Present`
-
-- Building web applications across frontend, backend and database layers
-- Guiding students through programming concepts, debugging and project development
-- Supporting technical training sessions and practical coding exercises
-
-**🔹 Python & Django Intern** — *Progressive Software Solutions and Training*
-`Oct 2025 – Mar 2026`
-
-- Developed a Django web app with dynamic data handling and real-time backend logic
-- Designed and managed a relational SQLite database
-- Debugging, testing and workflow improvements
-
-<br/>
-
-<!-- ===================== CERTIFICATIONS ===================== -->
-## 📜 Certifications
-
-| Certification | Issuer | Date |
-|---|---|---|
-| 🏅 Advanced AI Program (5-Day Workshop) | TechySpot LLP | Feb 2026 |
-| 🐍 Python Programming | ICT Academy of Kerala | Sep 2025 |
-| 📊 Data Visualization using Power BI | KGISL MicroCollege | Jan 2025 |
-| 🤖 Python Basics for Data Science | IBM | Aug 2023 |
-
-<br/>
-
-<!-- ===================== STATS ===================== -->
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=abhijithmohanan341&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abhijithmohanan341&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-<img src="https://streak-stats.demolab.com?user=abhijithmohanan341&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=abhijithmohanan341&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies"/>
-
-</div>
-
-<br/>
-
-<!-- ===================== FOOTER ===================== -->
-<div align="center">
+---
 
 ### 📫 Let's Connect
 
-<a href="https://www.linkedin.com/in/abhijithmohanan341"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:abhijithmohanan341@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/abhijithmohanan341" target="_blank">LinkedIn</a> •
+  <a href="mailto:abhijithmohanan341@gmail.com">Email</a> •
+  <a href="https://github.com/abhijithmohanan341" target="_blank">GitHub</a>
+</p>
 
-<i>⭐ Open to opportunities in software development — especially Python / Django roles.</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
-
-</div>
+<p align="center">
+  <i>Open to opportunities in software development, especially Python/Django roles.</i>
+</p>
